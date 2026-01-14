@@ -4,6 +4,7 @@ namespace App\Filament\Wrh\Resources;
 use App\Filament\Wrh\Resources\WarehouseResource\Pages;
 use App\Models\Warehouse;
 use Filament\Forms\Components\Checkbox;
+use Filament\Forms\Components\Hidden;
 use Filament\Forms\Components\Section;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\Textarea;

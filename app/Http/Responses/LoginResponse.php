@@ -21,7 +21,7 @@ class LoginResponse implements LoginResponseContract
         if ($user->hasAnyRole(['sysadmin', 'admin'])) {
             return redirect()->to(Filament::getPanel('adm')->getUrl());
         } elseif ($user->hasAnyRole(['manager', 'employee', 'guest'])) {
-            return redirect()->to(Filament::getPanel('wrh')->getUrl());
+            return redirect()->to(Filament::getPanel('mar')->getUrl());
         } else {
             Auth::logout();
             $request->session()->invalidate();
